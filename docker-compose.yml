@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    environment:
+      - EVENTS_DB=sqlite:////app/data/events.db
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data

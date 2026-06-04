@@ -1,0 +1,20 @@
+{
+  "store_id": "STORE_BLR_002",
+  "cameras": {
+    "CAM_ENTRY_01": {
+      "default_event_type": "ENTRY",
+      "zone_id": null,
+      "sku_zone": null
+    },
+    "CAM_FLOOR_01": {
+      "default_event_type": "ZONE_DWELL",
+      "zone_id": "SKINCARE",
+      "sku_zone": "MOISTURISER"
+    },
+    "CAM_BILLING_01": {
+      "default_event_type": "BILLING_QUEUE_JOIN",
+      "zone_id": "BILLING",
+      "sku_zone": "BILLING"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Videos & datasets
+*.mp4
+*.avi
+*.mov
+*.zip
+datasets/
+videos/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
